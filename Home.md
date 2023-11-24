@@ -51,7 +51,7 @@ scancel USERNAME
 The default salloc allocation is 1 CPU and 1 GB of memory. Adjust this by specifying -n CPU# and --mem Megabytes. You may request up to 5 hours of CPU time for interactive jobs. For the purposes of this workshop, we will request a little bit more memory.
 
 
-`salloc --time 5:00:00 --partition cpu23 --mem 32GB `
+`salloc --time 5:00:00 --partition cpu2023 --mem 32GB `
 
 
 # Basic Unix commands
