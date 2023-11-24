@@ -4,7 +4,10 @@
 ## Login:
 
 Open the ssh client that you have installed or a terminal window and type:
- `ssh USERNAME@arc.ucalgary.ca`
+ 
+```
+ssh USERNAME@arc.ucalgary.ca
+```
 
 Once prompted enter the password. The USERNAME and password are the ones you use 
 
