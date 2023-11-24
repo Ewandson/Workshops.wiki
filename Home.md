@@ -1,35 +1,19 @@
 
-# Compute cluster access
-
-## TALC Account
-
-For the purpose of this workshop we will be working on the Teaching and learning computer cluster (TALC) at UofC.We will be logging into **talc.ucalgary.ca** with your Ucalgary credentials (the ones you use for your email)
-
-
-##  How to access the cluster
-
-To access the cluster, we will need to use an ssh client like terminal or putty.
-
-### For Windows:
-
-Install [PuTTY](https://www.putty.org/)
-
-### For Mac:
-You can either use already installed Terminal or download [iTerm2](https://iterm2.com/)
+# Cluster Access
 
 ## Login:
 
-Open the ssh client that you have installed and type:
- `ssh USERNAME@talc.ucalgary.ca`
+Open the ssh client that you have installed or a terminal window and type:
+ `ssh USERNAME@arc.ucalgary.ca`
 
 Once prompted enter the password. The USERNAME and password are the ones you use 
 
-## Working on TALC and SLURM commands
+## Working on ARC and SLURM commands
 
-The TALC login node may be used for such tasks as editing files, compiling programs and running short tests while developing programs. CPU intensive workloads on the login node should be restricted to under 15 minutes as per [the cluster guidelines](https://rcs.ucalgary.ca/General_Cluster_Guidelines_and_Policies). For interactive workloads exceeding 15 minutes, use the [salloc command](https://rcs.ucalgary.ca/Running_jobs#Interactive_jobs) to allocate an interactive session on a compute node.
+The ARC login node may be used for such tasks as editing files, compiling programs and running short tests while developing programs. CPU intensive workloads on the login node should be restricted to under 15 minutes as per [the cluster guidelines](https://rcs.ucalgary.ca/General_Cluster_Guidelines_and_Policies). For interactive workloads exceeding 15 minutes, use the [salloc command](https://rcs.ucalgary.ca/Running_jobs#Interactive_jobs) to allocate an interactive session on a compute node.
 
 
-Following are some of the use commands while working on the cluster
+Following are some of the useful commands while working on the cluster
 
 The cluster uses SLURM, a software used to manage resources and allocating cluster resources when a job is submitted.To run a job, first you have to tell SLURM the requirements so that it can best allocate resources for all users over the entire cluster. 
 
@@ -64,14 +48,7 @@ scancel USERNAME
 The default salloc allocation is 1 CPU and 1 GB of memory. Adjust this by specifying -n CPU# and --mem Megabytes. You may request up to 5 hours of CPU time for interactive jobs. For the purposes of this workshop, we will request a little bit more memory.
 
 
-`salloc --time 5:00:00 --partition cpu16 --mem 32GB `
-
-
-
-# File transfer software
-
-For us to be able to transfer files to and from the compute cluster, we will need a file transfer client software. If you don't have one installed, our recommendation is to download [FileZilla](https://filezilla-project.org/download.php?show_all=1). Choose the appropriate file for your computer. We will show you during the workshop how to connect it to talc.ucalgary.ca 
-
+`salloc --time 5:00:00 --partition cpu23 --mem 32GB `
 
 
 # Basic Unix commands
